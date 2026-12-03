@@ -1,31 +1,126 @@
-# 💫 About Me:
-Durkesh Kumar S : A tech wizard with a flair for 3D magic in Blender, gaming prowess in Unity, and a knack for whipping up sleek websites. I'm not just about cool visuals – I dive into Game Development. Balancing creativity with game development, I'm your go-to for a tech-savvy spice in every project. Ready to turn ideas into digital dynamite! <br><br>Durkesh Kumar S<br><br>Creative Tech Enthusiast | 3D Modeling, Unity Game Dev, Web Dev | Unreal Game Dev<br><br>Let's transform ideas into digital wonders!
+<!-- Artwork lives in ./assets. The contribution snake is redrawn daily by .github/workflows/snake.yml -->
 
+<img src="assets/hero.svg" width="100%" alt="S Durkesh Kumar, Game Developer. Unreal Engine, Unity and XR."/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/durkeshkumar/) 
+<p align="center">
+<a href="mailto:sdurkeshkumar@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/durkeshkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://durkesh-kumar-s.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.YourCompany.WarriorWithin"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
+<a href="https://linktr.ee/DurkeshKumar"><img src="https://img.shields.io/badge/Linktree-2B2B2B?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DURKESH-KUMAR&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=DURKESH-KUMAR&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DURKESH-KUMAR&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build games in **Unreal Engine (C++ and Blueprints)** and **Unity (C#)**. Right now I'm a Game Developer at **Thryv Rehab Solutions**, making Unity games that connect to rehabilitation hardware so therapy is something patients want to come back to.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=DURKESH-KUMAR&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Before that I worked on VR at e-Yantra (IIT Bombay), gameplay and networking at Highbrow Interactive, and motion tracking for fitness apps at Smartan FitTech and NEUR XR Studio.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Games you can play
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=DURKESH-KUMAR&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### [Warrior Within](https://play.google.com/store/apps/details?id=com.YourCompany.WarriorWithin)
+
+A souls-like action game for Android, built in Unreal Engine 5 and released on Google Play under EmberArc Studios. I worked on character controls, enemy AI, the combat systems and mobile performance.
+
+<table>
+<tr>
+<td width="50%"><a href="https://play.google.com/store/apps/details?id=com.YourCompany.WarriorWithin"><img src="assets/warrior-within-boss.jpg" width="100%" alt="Warrior Within gameplay: the player faces a giant horned boss in a desert fortress"/></a></td>
+<td width="50%"><a href="https://play.google.com/store/apps/details?id=com.YourCompany.WarriorWithin"><img src="assets/warrior-within-fortress.jpg" width="100%" alt="Warrior Within: aerial view of the walled desert fortress"/></a></td>
+</tr>
+</table>
+
+### On itch.io
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://durkesh-kumar-s.itch.io/kannai-nabahtee"><img src="assets/kannai-nabahtee.jpg" width="100%" alt="Kannai Nabahtee cover art"/></a>
+<br><b><a href="https://durkesh-kumar-s.itch.io/kannai-nabahtee">Kannai Nabahtee</a></b>
+<br>An Unreal Engine platformer where you shift between past, present and future to open new paths.
+</td>
+<td width="33%" valign="top">
+<a href="https://durkesh-kumar-s.itch.io/bramayugam"><img src="assets/bramayugam.jpg" width="100%" alt="Bramayugam cover art"/></a>
+<br><b><a href="https://durkesh-kumar-s.itch.io/bramayugam">Bramayugam</a></b>
+<br>A horror platformer made in Unreal Engine for the Genesis 5 jam.
+</td>
+<td width="33%" valign="top">
+<a href="https://durkesh-kumar-s.itch.io/vaelgrim"><img src="assets/vaelgrim.jpg" width="100%" alt="Vaelgrim cover art"/></a>
+<br><b><a href="https://durkesh-kumar-s.itch.io/vaelgrim">Vaelgrim</a></b>
+<br>Hide from a ghost in a cave until you find the sword that can bind it. Made for Gamedeon Summer Jam.
+</td>
+</tr>
+</table>
+
+## Projects with source
+
+**Multiplayer**
+
+| Project | Built with | What's inside |
+|:--|:--|:--|
+| [AZI Protocol](https://github.com/DURKESH-KUMAR/AZI-PROTOCOL-ANDROID) | Unity, C#, Photon PUN | Third-person team shooter with rooms, player lists, teams, a scoreboard and match timer. Android and [Windows](https://github.com/DURKESH-KUMAR/AZI-PROTOCOL-WINDOWS) versions. |
+| [Steam Multiplayer](https://github.com/DURKESH-KUMAR/Online-Multiplayer-Game-Steam-SteamAdvanced) | Unreal 5.5, Blueprints, Advanced Sessions | Host a session, browse servers and join through Steam, with no IP sharing. |
+| [Transformer Shooter](https://github.com/DURKESH-KUMAR/Multiplayer-Transformer-Game-Unity-Photon) | Unity, C#, Photon PUN | Online sci-fi shooter with playable robots and matchmaking. |
+
+**Gameplay and AI**
+
+| Project | Built with | What's inside |
+|:--|:--|:--|
+| [Third-Person Shooter](https://github.com/DURKESH-KUMAR/Shooter-Unreal-CPP) | Unreal 5.5, C++ | Line-trace weapons, point damage, and enemies driven by custom behavior tree tasks and services. |
+| [Top-Down Shooter](https://github.com/DURKESH-KUMAR/Top-Down-Shooter-Unreal-CPP) | Unreal 5.5, C++ | Projectile combat with base weapon, bullet and enemy classes, plus behavior tree AI. |
+| [Fighting Game](https://github.com/DURKESH-KUMAR/Tekken-8-Fighting-Game) | Unity, C# | Tekken-inspired 3D fighter with character and stage select, dodges and an AI opponent. |
+| [Settlement System](https://github.com/DURKESH-KUMAR/Settlement-System-CPP) | Standard C++, no engine | Resources, buildings and timed production, written as a small object-oriented simulation. |
+
+**Motion, sensors and tools**
+
+| Project | Built with | What's inside |
+|:--|:--|:--|
+| [Motion Capture System](https://github.com/DURKESH-KUMAR/Motion-Capture-System-Unreal-Engine) | Unreal 5.5, MediaPipe4U, GStreamer | Drives a MetaHuman in real time from a webcam, with no mocap suit. |
+| [AGRINOVA Digital Twin](https://github.com/DURKESH-KUMAR/AGRINOVA-Digital-Twin-Simulation-Using-Unity) | Unity, C#, Arduino | A live 3D model of an onion store, fed by temperature, humidity and gas sensors. |
+| [Unity CI/CD](https://github.com/DURKESH-KUMAR/Unity-CICD) | GitHub Actions, GameCI | Builds a Windows player on every push and uploads it as an artifact. |
+
+## Experience
+
+| When | Role | Where |
+|:--|:--|:--|
+| Aug 2026 – now | Game Developer | Thryv Rehab Solutions |
+| May – Jul 2026 | VR Developer Intern | e-Yantra, IIT Bombay |
+| Sep – Nov 2025 | Game Developer Intern | Highbrow Interactive |
+| Jun 2025 | Unreal Engine Developer Intern | Smartan FitTech |
+| Apr – May 2025 | Unreal Engine AR/VR Developer Intern | NEUR XR Studio |
+
+**Awards**
+
+- Technical Excellence Award, e-YIC Innovation Challenge
+- 1st place, Animation and Asset Creation, National Level Game Jam 2025, REVA University
+- Top 100 of 5,000+ participants, Open Weaver Hackathon
+
+**Training and community:** completed the six-month Google x Unity Game Developer Training Program. B.Tech in Information Technology, Loyola ICAM College of Engineering and Technology. Member of the Game Development Association of Tamil Nadu and FOSS United.
+
+## Toolkit
+
+<p>
+<img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,c,python,java,blender,godot,arduino,git,githubactions&perline=12" alt="Unreal Engine, Unity, C++, C#, C, Python, Java, Blender, Godot, Arduino, Git, GitHub Actions"/>
+</p>
+
+- **Networking:** Unreal replication, Steam Sessions, Photon
+- **XR and motion:** Meta Quest, AR Foundation, MediaPipe4U, skeletal tracking, pose estimation
+- **Version control:** Git, Plastic SCM, Diversion, SourceTree
+
+## GitHub activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DURKESH-KUMAR&hide_border=true&background=00000000&ring=E07B2E&fire=E07B2E&currStreakLabel=FFB35C&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=9198A1&dates=9198A1&stroke=30363D">
+  <img src="https://streak-stats.demolab.com/?user=DURKESH-KUMAR&hide_border=true&background=00000000&ring=B8541A&fire=B8541A&currStreakLabel=B8541A&currStreakNum=1F2328&sideNums=1F2328&sideLabels=59636E&dates=59636E&stroke=D0D7DE" alt="GitHub contribution streak"/>
+</picture>
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake.svg" width="100%" alt="A snake eating its way through my contribution graph"/>
+</picture>
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DURKESH-KUMAR&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DURKESHKUMARS) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+Working on a game or an XR project? <a href="mailto:sdurkeshkumar@gmail.com"><b>Send me an email.</b></a>
+<br><sub>Enjoyed one of my games? You can <a href="https://paypal.me/DURKESHKUMARS">support my work on PayPal</a>.</sub>
+</p>

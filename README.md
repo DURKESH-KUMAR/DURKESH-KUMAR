@@ -59,97 +59,51 @@ A souls-like action game for Android, built in Unreal Engine 5 and released on G
 
 ## Game development stack
 
-<table>
-<tr>
-<td width="22%"><b>Unreal Engine 5</b></td>
-<td>
-<img src="https://img.shields.io/badge/Unreal%20Engine%205-5A2A24?style=for-the-badge&logo=unrealengine&logoColor=FFB35C" alt="Unreal Engine 5"/>
-<img src="https://img.shields.io/badge/C%2B%2B-5A2A24?style=for-the-badge&logo=cplusplus&logoColor=FFB35C" alt="C++"/>
-<img src="https://img.shields.io/badge/Blueprints-5A2A24?style=for-the-badge" alt="Blueprints"/>
-<img src="https://img.shields.io/badge/Behavior%20Trees-5A2A24?style=for-the-badge" alt="Behavior Trees"/>
-<img src="https://img.shields.io/badge/Enhanced%20Input-5A2A24?style=for-the-badge" alt="Enhanced Input"/>
-<img src="https://img.shields.io/badge/UMG-5A2A24?style=for-the-badge" alt="UMG"/>
-<img src="https://img.shields.io/badge/Niagara-5A2A24?style=for-the-badge" alt="Niagara"/>
-<img src="https://img.shields.io/badge/Animation%20Blueprints-5A2A24?style=for-the-badge" alt="Animation Blueprints"/>
-<img src="https://img.shields.io/badge/MetaHuman-5A2A24?style=for-the-badge" alt="MetaHuman"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Unity 6</b></td>
-<td>
-<img src="https://img.shields.io/badge/Unity%206-5A2A24?style=for-the-badge&logo=unity&logoColor=FFB35C" alt="Unity 6"/>
-<img src="https://img.shields.io/badge/C%23-5A2A24?style=for-the-badge" alt="C#"/>
-<img src="https://img.shields.io/badge/URP-5A2A24?style=for-the-badge" alt="URP"/>
-<img src="https://img.shields.io/badge/Shader%20Graph-5A2A24?style=for-the-badge" alt="Shader Graph"/>
-<img src="https://img.shields.io/badge/Input%20System-5A2A24?style=for-the-badge" alt="Input System"/>
-<img src="https://img.shields.io/badge/Cinemachine-5A2A24?style=for-the-badge" alt="Cinemachine"/>
-<img src="https://img.shields.io/badge/Timeline-5A2A24?style=for-the-badge" alt="Timeline"/>
-<img src="https://img.shields.io/badge/AI%20Navigation-5A2A24?style=for-the-badge" alt="AI Navigation"/>
-<img src="https://img.shields.io/badge/WebGL-5A2A24?style=for-the-badge" alt="WebGL"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Multiplayer</b></td>
-<td>
-<img src="https://img.shields.io/badge/Photon%20PUN%202-5A2A24?style=for-the-badge&logo=photon&logoColor=FFB35C" alt="Photon PUN 2"/>
-<img src="https://img.shields.io/badge/Netcode%20for%20GameObjects-5A2A24?style=for-the-badge" alt="Netcode for GameObjects"/>
-<img src="https://img.shields.io/badge/Unreal%20Replication-5A2A24?style=for-the-badge" alt="Unreal Replication"/>
-<img src="https://img.shields.io/badge/Steam%20Sessions-5A2A24?style=for-the-badge&logo=steam&logoColor=FFB35C" alt="Steam Sessions"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>XR and motion</b></td>
-<td>
-<img src="https://img.shields.io/badge/Meta%20Quest-5A2A24?style=for-the-badge&logo=meta&logoColor=FFB35C" alt="Meta Quest"/>
-<img src="https://img.shields.io/badge/AR%20Foundation-5A2A24?style=for-the-badge" alt="AR Foundation"/>
-<img src="https://img.shields.io/badge/ARCore-5A2A24?style=for-the-badge" alt="ARCore"/>
-<img src="https://img.shields.io/badge/MediaPipe-5A2A24?style=for-the-badge&logo=mediapipe&logoColor=FFB35C" alt="MediaPipe"/>
-<img src="https://img.shields.io/badge/GStreamer-5A2A24?style=for-the-badge" alt="GStreamer"/>
-<img src="https://img.shields.io/badge/OpenCV-5A2A24?style=for-the-badge&logo=opencv&logoColor=FFB35C" alt="OpenCV"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Hardware</b></td>
-<td>
-<img src="https://img.shields.io/badge/Arduino-5A2A24?style=for-the-badge&logo=arduino&logoColor=FFB35C" alt="Arduino"/>
-<img src="https://img.shields.io/badge/nRF52840%20BLE-5A2A24?style=for-the-badge&logo=nordicsemiconductor&logoColor=FFB35C" alt="nRF52840 BLE"/>
-<img src="https://img.shields.io/badge/Zephyr%20RTOS-5A2A24?style=for-the-badge" alt="Zephyr RTOS"/>
-<img src="https://img.shields.io/badge/Serial%20I%2FO-5A2A24?style=for-the-badge" alt="Serial I/O"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Art and design</b></td>
-<td>
-<img src="https://img.shields.io/badge/Blender-5A2A24?style=for-the-badge&logo=blender&logoColor=FFB35C" alt="Blender"/>
-<img src="https://img.shields.io/badge/Figma-5A2A24?style=for-the-badge&logo=figma&logoColor=FFB35C" alt="Figma"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Other engines and languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Godot-5A2A24?style=for-the-badge&logo=godotengine&logoColor=FFB35C" alt="Godot"/>
-<img src="https://img.shields.io/badge/C-5A2A24?style=for-the-badge&logo=c&logoColor=FFB35C" alt="C"/>
-<img src="https://img.shields.io/badge/Python-5A2A24?style=for-the-badge&logo=python&logoColor=FFB35C" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-5A2A24?style=for-the-badge&logo=openjdk&logoColor=FFB35C" alt="Java"/>
-<img src="https://img.shields.io/badge/JavaScript-5A2A24?style=for-the-badge&logo=javascript&logoColor=FFB35C" alt="JavaScript"/>
-</td>
-</tr>
-<tr>
-<td width="22%"><b>Build and ship</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-5A2A24?style=for-the-badge&logo=git&logoColor=FFB35C" alt="Git"/>
-<img src="https://img.shields.io/badge/Git%20LFS-5A2A24?style=for-the-badge&logo=gitlfs&logoColor=FFB35C" alt="Git LFS"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-5A2A24?style=for-the-badge&logo=githubactions&logoColor=FFB35C" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/GameCI-5A2A24?style=for-the-badge" alt="GameCI"/>
-<img src="https://img.shields.io/badge/Plastic%20SCM-5A2A24?style=for-the-badge" alt="Plastic SCM"/>
-<img src="https://img.shields.io/badge/Diversion-5A2A24?style=for-the-badge" alt="Diversion"/>
-<img src="https://img.shields.io/badge/Sourcetree-5A2A24?style=for-the-badge&logo=sourcetree&logoColor=FFB35C" alt="Sourcetree"/>
-<img src="https://img.shields.io/badge/Android-5A2A24?style=for-the-badge&logo=android&logoColor=FFB35C" alt="Android"/>
-<img src="https://img.shields.io/badge/Google%20Play-5A2A24?style=for-the-badge&logo=googleplay&logoColor=FFB35C" alt="Google Play"/>
-<img src="https://img.shields.io/badge/itch.io-5A2A24?style=for-the-badge&logo=itchdotio&logoColor=FFB35C" alt="itch.io"/>
-</td>
-</tr>
-</table>
+**Engines and languages**
+
+<p>
+<img src="assets/stack/unreal.svg" width="88" alt="Unreal 5"/>
+<img src="assets/stack/unity.svg" width="88" alt="Unity 6"/>
+<img src="assets/stack/godot.svg" width="88" alt="Godot"/>
+<img src="assets/stack/cpp.svg" width="88" alt="C++"/>
+<img src="assets/stack/csharp.svg" width="88" alt="C#"/>
+<img src="assets/stack/c.svg" width="88" alt="C"/>
+<img src="assets/stack/python.svg" width="88" alt="Python"/>
+<img src="assets/stack/java.svg" width="88" alt="Java"/>
+<img src="assets/stack/javascript.svg" width="88" alt="JavaScript"/>
+</p>
+
+**Multiplayer, XR, hardware and art**
+
+<p>
+<img src="assets/stack/photon.svg" width="88" alt="Photon"/>
+<img src="assets/stack/steam.svg" width="88" alt="Steam"/>
+<img src="assets/stack/meta.svg" width="88" alt="Meta Quest"/>
+<img src="assets/stack/mediapipe.svg" width="88" alt="MediaPipe"/>
+<img src="assets/stack/opencv.svg" width="88" alt="OpenCV"/>
+<img src="assets/stack/arduino.svg" width="88" alt="Arduino"/>
+<img src="assets/stack/nordic.svg" width="88" alt="nRF52840"/>
+<img src="assets/stack/blender.svg" width="88" alt="Blender"/>
+<img src="assets/stack/figma.svg" width="88" alt="Figma"/>
+</p>
+
+**Build and ship**
+
+<p>
+<img src="assets/stack/git.svg" width="88" alt="Git"/>
+<img src="assets/stack/actions.svg" width="88" alt="Actions"/>
+<img src="assets/stack/sourcetree.svg" width="88" alt="Sourcetree"/>
+<img src="assets/stack/android.svg" width="88" alt="Android"/>
+<img src="assets/stack/googleplay.svg" width="88" alt="Google Play"/>
+<img src="assets/stack/itch.svg" width="88" alt="itch.io"/>
+</p>
+
+**What I use inside them**
+
+- **Unreal:** Blueprints, Behavior Trees, Enhanced Input, UMG, Niagara, Animation Blueprints, MetaHuman, replication
+- **Unity:** URP, Shader Graph, Input System, Cinemachine, Timeline, AI Navigation, Netcode for GameObjects, WebGL
+- **XR and devices:** AR Foundation, ARCore, GStreamer, Zephyr RTOS, Bluetooth LE, serial I/O
+- **Pipeline:** GameCI, Git LFS, Plastic SCM, Diversion
 
 ## Projects with source
 

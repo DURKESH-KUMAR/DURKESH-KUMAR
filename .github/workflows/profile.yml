@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Update profile graphics
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/snake.yml"]
+    paths: [".github/workflows/profile.yml", "scripts/**"]
 
 permissions:
   contents: write
@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: Draw the snake from the contribution graph
         uses: Platane/snk@v3
         with:
@@ -23,10 +24,18 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#b3261e&color_dots=#ebedf0,#ffd8a8,#ffb35c,#e07b2e,#a44a1c
             dist/snake-dark.svg?color_snake=#e5534b&color_dots=#161b22,#4a2419,#8a431f,#c8662b,#ffb35c
+      - name: Draw the stats card
+        run: node scripts/stats.mjs "$GITHUB_REPOSITORY_OWNER" dist-stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Collect the graphics
+        run: |
+          mkdir -p site
+          cp dist/*.svg dist-stats/*.svg site/
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: site
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

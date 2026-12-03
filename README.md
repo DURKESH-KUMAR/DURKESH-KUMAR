@@ -1,4 +1,4 @@
-<!-- Artwork lives in ./assets. The contribution snake is redrawn daily by .github/workflows/snake.yml -->
+<!-- Artwork lives in ./assets. The stats card and snake are redrawn daily by .github/workflows/profile.yml -->
 
 <img src="assets/hero.svg" width="100%" alt="S Durkesh Kumar, Game Developer. Unreal Engine, Unity and XR."/>
 
@@ -13,6 +13,14 @@
 I build games in **Unreal Engine (C++ and Blueprints)** and **Unity (C#)**. Right now I'm a Game Developer at **Thryv Rehab Solutions**, making Unity games that connect to rehabilitation hardware so therapy is something patients want to come back to.
 
 Before that I worked on VR at e-Yantra (IIT Bombay), gameplay and networking at Highbrow Interactive, and motion tracking for fitness apps at Smartan FitTech and NEUR XR Studio.
+
+<table>
+<tr>
+<td width="33%" valign="top"><b>Gameplay and combat</b><br>Character controllers, weapons, enemy AI and boss fights in Unreal C++, Blueprints and Unity C#.</td>
+<td width="33%" valign="top"><b>Multiplayer</b><br>Lobbies, matchmaking and synced play with Photon, Steam Sessions and Unreal replication.</td>
+<td width="33%" valign="top"><b>XR and motion</b><br>Meta Quest apps, webcam motion capture, and games driven by sensors and rehab hardware.</td>
+</tr>
+</table>
 
 ## Games you can play
 
@@ -49,6 +57,100 @@ A souls-like action game for Android, built in Unreal Engine 5 and released on G
 </tr>
 </table>
 
+## Game development stack
+
+<table>
+<tr>
+<td width="22%"><b>Unreal Engine 5</b></td>
+<td>
+<img src="https://img.shields.io/badge/Unreal%20Engine%205-5A2A24?style=for-the-badge&logo=unrealengine&logoColor=FFB35C" alt="Unreal Engine 5"/>
+<img src="https://img.shields.io/badge/C%2B%2B-5A2A24?style=for-the-badge&logo=cplusplus&logoColor=FFB35C" alt="C++"/>
+<img src="https://img.shields.io/badge/Blueprints-5A2A24?style=for-the-badge" alt="Blueprints"/>
+<img src="https://img.shields.io/badge/Behavior%20Trees-5A2A24?style=for-the-badge" alt="Behavior Trees"/>
+<img src="https://img.shields.io/badge/Enhanced%20Input-5A2A24?style=for-the-badge" alt="Enhanced Input"/>
+<img src="https://img.shields.io/badge/UMG-5A2A24?style=for-the-badge" alt="UMG"/>
+<img src="https://img.shields.io/badge/Niagara-5A2A24?style=for-the-badge" alt="Niagara"/>
+<img src="https://img.shields.io/badge/Animation%20Blueprints-5A2A24?style=for-the-badge" alt="Animation Blueprints"/>
+<img src="https://img.shields.io/badge/MetaHuman-5A2A24?style=for-the-badge" alt="MetaHuman"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Unity 6</b></td>
+<td>
+<img src="https://img.shields.io/badge/Unity%206-5A2A24?style=for-the-badge&logo=unity&logoColor=FFB35C" alt="Unity 6"/>
+<img src="https://img.shields.io/badge/C%23-5A2A24?style=for-the-badge" alt="C#"/>
+<img src="https://img.shields.io/badge/URP-5A2A24?style=for-the-badge" alt="URP"/>
+<img src="https://img.shields.io/badge/Shader%20Graph-5A2A24?style=for-the-badge" alt="Shader Graph"/>
+<img src="https://img.shields.io/badge/Input%20System-5A2A24?style=for-the-badge" alt="Input System"/>
+<img src="https://img.shields.io/badge/Cinemachine-5A2A24?style=for-the-badge" alt="Cinemachine"/>
+<img src="https://img.shields.io/badge/Timeline-5A2A24?style=for-the-badge" alt="Timeline"/>
+<img src="https://img.shields.io/badge/AI%20Navigation-5A2A24?style=for-the-badge" alt="AI Navigation"/>
+<img src="https://img.shields.io/badge/WebGL-5A2A24?style=for-the-badge" alt="WebGL"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Multiplayer</b></td>
+<td>
+<img src="https://img.shields.io/badge/Photon%20PUN%202-5A2A24?style=for-the-badge&logo=photon&logoColor=FFB35C" alt="Photon PUN 2"/>
+<img src="https://img.shields.io/badge/Netcode%20for%20GameObjects-5A2A24?style=for-the-badge" alt="Netcode for GameObjects"/>
+<img src="https://img.shields.io/badge/Unreal%20Replication-5A2A24?style=for-the-badge" alt="Unreal Replication"/>
+<img src="https://img.shields.io/badge/Steam%20Sessions-5A2A24?style=for-the-badge&logo=steam&logoColor=FFB35C" alt="Steam Sessions"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>XR and motion</b></td>
+<td>
+<img src="https://img.shields.io/badge/Meta%20Quest-5A2A24?style=for-the-badge&logo=meta&logoColor=FFB35C" alt="Meta Quest"/>
+<img src="https://img.shields.io/badge/AR%20Foundation-5A2A24?style=for-the-badge" alt="AR Foundation"/>
+<img src="https://img.shields.io/badge/ARCore-5A2A24?style=for-the-badge" alt="ARCore"/>
+<img src="https://img.shields.io/badge/MediaPipe-5A2A24?style=for-the-badge&logo=mediapipe&logoColor=FFB35C" alt="MediaPipe"/>
+<img src="https://img.shields.io/badge/GStreamer-5A2A24?style=for-the-badge" alt="GStreamer"/>
+<img src="https://img.shields.io/badge/OpenCV-5A2A24?style=for-the-badge&logo=opencv&logoColor=FFB35C" alt="OpenCV"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Hardware</b></td>
+<td>
+<img src="https://img.shields.io/badge/Arduino-5A2A24?style=for-the-badge&logo=arduino&logoColor=FFB35C" alt="Arduino"/>
+<img src="https://img.shields.io/badge/nRF52840%20BLE-5A2A24?style=for-the-badge&logo=nordicsemiconductor&logoColor=FFB35C" alt="nRF52840 BLE"/>
+<img src="https://img.shields.io/badge/Zephyr%20RTOS-5A2A24?style=for-the-badge" alt="Zephyr RTOS"/>
+<img src="https://img.shields.io/badge/Serial%20I%2FO-5A2A24?style=for-the-badge" alt="Serial I/O"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Art and design</b></td>
+<td>
+<img src="https://img.shields.io/badge/Blender-5A2A24?style=for-the-badge&logo=blender&logoColor=FFB35C" alt="Blender"/>
+<img src="https://img.shields.io/badge/Figma-5A2A24?style=for-the-badge&logo=figma&logoColor=FFB35C" alt="Figma"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Other engines and languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/Godot-5A2A24?style=for-the-badge&logo=godotengine&logoColor=FFB35C" alt="Godot"/>
+<img src="https://img.shields.io/badge/C-5A2A24?style=for-the-badge&logo=c&logoColor=FFB35C" alt="C"/>
+<img src="https://img.shields.io/badge/Python-5A2A24?style=for-the-badge&logo=python&logoColor=FFB35C" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-5A2A24?style=for-the-badge&logo=openjdk&logoColor=FFB35C" alt="Java"/>
+<img src="https://img.shields.io/badge/JavaScript-5A2A24?style=for-the-badge&logo=javascript&logoColor=FFB35C" alt="JavaScript"/>
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Build and ship</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-5A2A24?style=for-the-badge&logo=git&logoColor=FFB35C" alt="Git"/>
+<img src="https://img.shields.io/badge/Git%20LFS-5A2A24?style=for-the-badge&logo=gitlfs&logoColor=FFB35C" alt="Git LFS"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-5A2A24?style=for-the-badge&logo=githubactions&logoColor=FFB35C" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/GameCI-5A2A24?style=for-the-badge" alt="GameCI"/>
+<img src="https://img.shields.io/badge/Plastic%20SCM-5A2A24?style=for-the-badge" alt="Plastic SCM"/>
+<img src="https://img.shields.io/badge/Diversion-5A2A24?style=for-the-badge" alt="Diversion"/>
+<img src="https://img.shields.io/badge/Sourcetree-5A2A24?style=for-the-badge&logo=sourcetree&logoColor=FFB35C" alt="Sourcetree"/>
+<img src="https://img.shields.io/badge/Android-5A2A24?style=for-the-badge&logo=android&logoColor=FFB35C" alt="Android"/>
+<img src="https://img.shields.io/badge/Google%20Play-5A2A24?style=for-the-badge&logo=googleplay&logoColor=FFB35C" alt="Google Play"/>
+<img src="https://img.shields.io/badge/itch.io-5A2A24?style=for-the-badge&logo=itchdotio&logoColor=FFB35C" alt="itch.io"/>
+</td>
+</tr>
+</table>
+
 ## Projects with source
 
 **Multiplayer**
@@ -76,6 +178,18 @@ A souls-like action game for Android, built in Unreal Engine 5 and released on G
 | [AGRINOVA Digital Twin](https://github.com/DURKESH-KUMAR/AGRINOVA-Digital-Twin-Simulation-Using-Unity) | Unity, C#, Arduino | A live 3D model of an onion store, fed by temperature, humidity and gas sensors. |
 | [Unity CI/CD](https://github.com/DURKESH-KUMAR/Unity-CICD) | GitHub Actions, GameCI | Builds a Windows player on every push and uploads it as an artifact. |
 
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/stats.svg" width="100%" alt="My GitHub contributions: totals, longest streak, and charts by year and month"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake.svg" width="100%" alt="A snake eating its way through my contribution graph"/>
+</picture>
+
 ## Experience
 
 | When | Role | Where |
@@ -93,30 +207,6 @@ A souls-like action game for Android, built in Unreal Engine 5 and released on G
 - Top 100 of 5,000+ participants, Open Weaver Hackathon
 
 **Training and community:** completed the six-month Google x Unity Game Developer Training Program. B.Tech in Information Technology, Loyola ICAM College of Engineering and Technology. Member of the Game Development Association of Tamil Nadu and FOSS United.
-
-## Toolkit
-
-<p>
-<img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,c,python,java,blender,godot,arduino,git,githubactions&perline=12" alt="Unreal Engine, Unity, C++, C#, C, Python, Java, Blender, Godot, Arduino, Git, GitHub Actions"/>
-</p>
-
-- **Networking:** Unreal replication, Steam Sessions, Photon
-- **XR and motion:** Meta Quest, AR Foundation, MediaPipe4U, skeletal tracking, pose estimation
-- **Version control:** Git, Plastic SCM, Diversion, SourceTree
-
-## GitHub activity
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DURKESH-KUMAR&hide_border=true&background=00000000&ring=E07B2E&fire=E07B2E&currStreakLabel=FFB35C&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=9198A1&dates=9198A1&stroke=30363D">
-  <img src="https://streak-stats.demolab.com/?user=DURKESH-KUMAR&hide_border=true&background=00000000&ring=B8541A&fire=B8541A&currStreakLabel=B8541A&currStreakNum=1F2328&sideNums=1F2328&sideLabels=59636E&dates=59636E&stroke=D0D7DE" alt="GitHub contribution streak"/>
-</picture>
-<br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/DURKESH-KUMAR/DURKESH-KUMAR/output/snake.svg" width="100%" alt="A snake eating its way through my contribution graph"/>
-</picture>
-</div>
 
 ---
 

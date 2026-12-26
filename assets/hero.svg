@@ -1,18 +1,16 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="S Durkesh Kumar, Game Developer. Unreal Engine, Unity and XR.">
 <style>
 .e{fill:#ffb35c;opacity:0;animation:rise linear infinite}
 @keyframes rise{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(50px,-290px);opacity:0}}
-.hp{transform-origin:60px 0;animation:fill 1.6s cubic-bezier(.2,.7,.2,1) both}
-@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .w{fill:#ffc46b;animation:flick 3.4s ease-in-out infinite}
 @keyframes flick{0%,100%{opacity:.95}45%{opacity:.6}60%{opacity:.85}}
-@media (prefers-reduced-motion:reduce){.e,.hp,.w{animation:none}}
+@media (prefers-reduced-motion:reduce){.e,.w{animation:none}}
 </style>
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1420"/><stop offset=".5" stop-color="#5a2a24"/><stop offset=".85" stop-color="#c8662b"/></linearGradient>
 <linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#120d14" stop-opacity=".9"/><stop offset=".65" stop-color="#120d14" stop-opacity="0"/></linearGradient>
 <radialGradient id="sun"><stop offset="0" stop-color="#ffe0a0"/><stop offset=".22" stop-color="#ffb956"/><stop offset=".24" stop-color="#ff9a3c" stop-opacity=".5"/><stop offset="1" stop-color="#ff8a30" stop-opacity="0"/></radialGradient>
-<linearGradient id="hp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8413a"/><stop offset="1" stop-color="#8e1c22"/></linearGradient>
 <clipPath id="c"><rect width="1200" height="400" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
@@ -20,7 +18,8 @@
 <circle cx="880" cy="170" r="230" fill="url(#sun)"/>
 <path d="M0 290L120 240 210 268 340 214 470 272 600 236 720 276 860 246 1000 280 1200 238V400H0Z" fill="#6b2f25" opacity=".75"/>
 <path d="M760 330V178V169H774V178H788V169H802V178H816V169H830V330ZM822 330V206V197H836V206H850V197H864V206H878V197H892V206H906V197H920V206H934V197H948V206H962V197H976V330ZM900 330V150V141H914V150H928V141H942V330ZM968 330V132V123H982V132H996V123H1010V132H1024V123H1038V132H1052V123H1066V330ZM1058 330V200V191H1072V200H1086V191H1100V200H1114V191H1128V200H1142V191H1156V200H1170V191H1184V330ZM1130 330V164V155H1144V164H1158V155H1172V330Z" fill="#2a1719"/>
-<path d="M989 132V84M921 150V112" stroke="#2a1719" stroke-width="3"/><path d="M990 85l30 8-30 9ZM922 113l24 7-24 7Z" fill="#c2352f"/>
+<path d="M989 132V84M921 150V112" stroke="#2a1719" stroke-width="3"/>
+<path d="M990 85l30 8-30 9ZM922 113l24 7-24 7Z" fill="#c2352f"/>
 <rect class="w" x="790" y="222" width="5" height="13" rx="2.5"/><rect class="w" x="918" y="186" width="5" height="13" rx="2.5"/><rect class="w" x="1000" y="172" width="5" height="13" rx="2.5"/><rect class="w" x="1030" y="172" width="5" height="13" rx="2.5"/><rect class="w" x="1150" y="200" width="5" height="13" rx="2.5"/>
 <path d="M0 318C200 284 380 336 600 312S1000 286 1200 314V400H0Z" fill="#1f1216"/>
 <rect width="1200" height="400" fill="url(#shade)"/>
@@ -29,6 +28,5 @@
 <text x="56" y="184" font-family="Georgia,'Times New Roman',serif" font-size="72" fill="#fff4e3">S Durkesh Kumar</text>
 <text x="58" y="234" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="29" fill="#f0d9c4">Unreal Engine, Unity and XR</text>
 <text x="60" y="336" font-family="Georgia,'Times New Roman',serif" font-size="25" fill="#fff4e3">Combat, multiplayer and motion-driven play</text>
-<rect x="57" y="351" width="1086" height="16" fill="#0d080b" stroke="#a98a62" stroke-width="1.5"/>
-<rect class="hp" x="60" y="354" width="1080" height="10" fill="url(#hp)"/>
-</g></svg>
+</g>
+</svg>
